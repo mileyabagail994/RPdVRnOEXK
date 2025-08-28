@@ -1,0 +1,16 @@
+```python
+import random
+
+class Dice:
+    def __init__(self, sides=6):
+        self.sides = sides
+
+    def roll(self):
+        return random.randint(1, self.sides)
+
+d6 = Dice()
+
+print("Rolling a 6-sided dice:")
+for i in range(5):
+    print(f"Roll {i + 1}: {d6.roll()}")
+``` 
